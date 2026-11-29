@@ -1,22 +1,24 @@
 {
-  "updated_at": "2026-11-28T11:51:19.586082+08:00",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29T11:00:56.259116+08:00",
+  "date": "2026-11-29",
   "last_fetch_urls": [
-    "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
-    "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-    "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers",
-    "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
-    "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch"
-  ],
-  "last_new_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival",
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
     "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab"
   ],
+  "last_new_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph"
+  ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
     "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
     "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
     "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers",
     "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in",
-    "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
     "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois",
     "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island",
     "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day",
