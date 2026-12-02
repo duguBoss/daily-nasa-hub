@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-01T18:42:49.644973+08:00",
-  "date": "2026-12-01",
+  "updated_at": "2026-12-03T01:25:13.229197+08:00",
+  "date": "2026-12-03",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
-    "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
-    "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm",
-    "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2",
-    "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact"
+    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
+    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact"
+    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
+    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
+    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
     "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
     "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters",
     "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm",
