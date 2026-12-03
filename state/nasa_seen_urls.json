@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-03T01:25:13.229197+08:00",
-  "date": "2026-12-03",
+  "updated_at": "2026-12-04T05:29:55.900790+08:00",
+  "date": "2026-12-04",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
-    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan"
+    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+    "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+    "https://www.nasa.gov/image-article/astronaut-installs-irosa",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
-    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan"
+    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+    "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
+    "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
+    "https://www.nasa.gov/image-article/astronaut-installs-irosa",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers",
     "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
     "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
     "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact",
