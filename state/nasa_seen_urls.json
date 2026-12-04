@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-04T05:29:55.900790+08:00",
+  "updated_at": "2026-12-04T19:01:23.301929+08:00",
   "date": "2026-12-04",
   "last_fetch_urls": [
-    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
-    "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
-    "https://www.nasa.gov/image-article/astronaut-installs-irosa",
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers"
+    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+    "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
-    "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz"
+    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
+    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
+    "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist",
     "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat",
     "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz",
     "https://www.nasa.gov/image-article/astronaut-installs-irosa",
