@@ -1,18 +1,22 @@
 {
-  "updated_at": "2026-12-04T19:01:23.301929+08:00",
-  "date": "2026-12-04",
+  "updated_at": "2026-12-05T11:33:56.373150+08:00",
+  "date": "2026-12-05",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
-    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
-    "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist"
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health",
+    "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
-    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california"
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health",
+    "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
     "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
     "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california",
     "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist",
