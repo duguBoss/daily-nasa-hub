@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-05T11:33:56.373150+08:00",
-  "date": "2026-12-05",
+  "updated_at": "2026-12-06T11:12:16.307642+08:00",
+  "date": "2026-12-06",
   "last_fetch_urls": [
+    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
-    "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health",
-    "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
-    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans"
+    "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
     "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health",
     "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
