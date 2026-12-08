@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-07T11:22:45.716739+08:00",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T15:33:57.151713+08:00",
+  "date": "2026-12-08",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
-    "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
-    "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health"
+    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind"
+    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
   ],
   "seen_urls": [
+    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster",
     "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
     "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
