@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-08T15:33:57.151713+08:00",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09T14:39:08.943364+08:00",
+  "date": "2026-12-09",
   "last_fetch_urls": [
-    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
-    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
-    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole",
-    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster"
+    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+    "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
   ],
   "last_new_urls": [
-    "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
-    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+    "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
     "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed",
     "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
     "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
