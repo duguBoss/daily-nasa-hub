@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-09T14:39:08.943364+08:00",
-  "date": "2026-12-09",
+  "updated_at": "2026-12-10T18:21:08.805260+08:00",
+  "date": "2026-12-10",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
-    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-    "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
-    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
-    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
+    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
+    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
+    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
+    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
+    "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
-    "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon"
+    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
+    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
+    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
+    "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
     "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
     "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
     "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
