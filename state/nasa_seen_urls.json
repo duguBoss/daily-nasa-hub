@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-10T18:21:08.805260+08:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T19:33:38.799174+08:00",
+  "date": "2026-12-11",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
-    "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life"
+    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
-    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners"
+    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
+    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
     "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman",
     "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners",
     "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
