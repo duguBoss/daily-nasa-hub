@@ -1,18 +1,22 @@
 {
-  "updated_at": "2026-12-11T19:33:38.799174+08:00",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12T19:50:32.592796+08:00",
+  "date": "2026-12-12",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
-    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
-    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
-    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again"
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health",
+    "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2",
+    "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
-    "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin"
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health",
+    "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2",
+    "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations",
     "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
     "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin",
     "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
