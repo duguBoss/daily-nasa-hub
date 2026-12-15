@@ -1,18 +1,21 @@
 {
-  "updated_at": "2026-12-14T18:02:10.896716+08:00",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-16T00:01:34.905799+08:00",
+  "date": "2026-12-15",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-    "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
-    "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch"
+    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+    "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+    "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+    "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters"
+    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+    "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+    "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
+    "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+    "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi",
     "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
     "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters",
     "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch",
