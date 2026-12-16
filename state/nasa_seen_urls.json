@@ -1,17 +1,21 @@
 {
-  "updated_at": "2026-12-16T00:01:34.905799+08:00",
-  "date": "2026-12-15",
+  "updated_at": "2026-12-16T17:50:45.323017+08:00",
+  "date": "2026-12-16",
   "last_fetch_urls": [
-    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
-    "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
-    "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
-    "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi"
+    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
-    "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation"
+    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
+    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
     "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
     "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation",
     "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
