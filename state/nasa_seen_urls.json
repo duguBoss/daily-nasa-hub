@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-16T17:50:45.323017+08:00",
-  "date": "2026-12-16",
+  "updated_at": "2026-12-17T10:17:21.526582+08:00",
+  "date": "2026-12-17",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
-    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
-    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires"
+    "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+    "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+    "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
+    "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
-    "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires"
+    "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
+    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
+    "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
+    "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
+    "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
     "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
     "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires",
     "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
