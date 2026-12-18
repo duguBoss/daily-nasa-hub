@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-17T10:17:21.526582+08:00",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T09:26:30.367342+08:00",
+  "date": "2026-12-18",
   "last_fetch_urls": [
-    "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
-    "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
-    "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
-    "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt"
+    "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+    "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+    "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
+    "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
-    "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel"
+    "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles"
   ],
   "seen_urls": [
+    "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+    "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+    "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
+    "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
     "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim",
     "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel",
     "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
