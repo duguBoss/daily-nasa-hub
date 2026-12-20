@@ -1,23 +1,25 @@
 {
-  "updated_at": "2026-12-19T09:14:27.951876+08:00",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20T08:47:55.247699+08:00",
+  "date": "2026-12-20",
   "last_fetch_urls": [
-    "https://www.nasa.gov/image-article/space-station-festivities",
-    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
-    "https://science.nasa.gov/svs/eic-earth-science-technology-office",
-    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2",
-    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2"
-  ],
-  "last_new_urls": [
-    "https://www.nasa.gov/image-article/space-station-festivities",
-    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element"
-  ],
-  "seen_urls": [
-    "https://www.nasa.gov/image-article/space-station-festivities",
-    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
-    "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2",
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2",
+    "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1"
+  ],
+  "last_new_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph"
+  ],
+  "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2",
+    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2",
+    "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1",
+    "https://www.nasa.gov/image-article/space-station-festivities",
+    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+    "https://science.nasa.gov/svs/eic-earth-science-technology-office",
     "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
     "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
     "https://www.nasa.gov/image-article/northern-coalsack-nebula",
