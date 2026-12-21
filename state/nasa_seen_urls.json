@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-20T08:47:55.247699+08:00",
-  "date": "2026-12-20",
+  "updated_at": "2026-12-21T09:08:34.449452+08:00",
+  "date": "2026-12-21",
   "last_fetch_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
     "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2",
-    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2",
-    "https://www.nasa.gov/blogs/general-blog/2026/12/18/volume-2-issue-1"
+    "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
-    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph"
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
     "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-4-issue-2",
     "https://www.nasa.gov/blogs/odpo-quarterly/2026/12/18/volume-2-issue-1-2",
