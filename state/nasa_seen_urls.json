@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-22T11:16:57.617250+08:00",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23T10:10:20.277459+08:00",
+  "date": "2026-12-23",
   "last_fetch_urls": [
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-    "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
-    "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
-    "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control",
-    "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel"
+    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+    "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+    "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-    "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development"
+    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
   ],
   "seen_urls": [
+    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+    "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+    "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+    "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
     "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
     "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development",
     "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers",
