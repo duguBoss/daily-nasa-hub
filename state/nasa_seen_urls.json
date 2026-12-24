@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-23T10:10:20.277459+08:00",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24T10:28:05.675868+08:00",
+  "date": "2026-12-24",
   "last_fetch_urls": [
-    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
-    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
-    "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
-    "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
-    "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia"
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+    "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
+    "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7"
   ],
   "last_new_urls": [
-    "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
-    "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module"
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+    "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
+    "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
     "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
     "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
     "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
