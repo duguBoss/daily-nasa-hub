@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-24T10:28:05.675868+08:00",
-  "date": "2026-12-24",
+  "updated_at": "2026-12-25T10:26:41.418479+08:00",
+  "date": "2026-12-25",
   "last_fetch_urls": [
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
-    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
-    "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
-    "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7"
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare",
     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
     "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
