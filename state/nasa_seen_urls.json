@@ -1,18 +1,23 @@
 {
-  "updated_at": "2026-12-30T10:38:45.058114+08:00",
-  "date": "2026-12-30",
+  "updated_at": "2026-12-31T10:29:05.982997+08:00",
+  "date": "2026-12-31",
   "last_fetch_urls": [
-    "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
-    "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
-    "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
-    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
-    "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight"
+    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+    "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+    "https://www.nasa.gov/image-article/snowy-chicago",
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year"
   ],
   "last_new_urls": [
-    "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
-    "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a"
+    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
   ],
   "seen_urls": [
+    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+    "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+    "https://www.nasa.gov/image-article/snowy-chicago",
+    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
     "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
     "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
     "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
