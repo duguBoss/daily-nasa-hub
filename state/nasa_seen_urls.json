@@ -1,18 +1,22 @@
 {
-  "updated_at": "2026-12-31T10:29:05.982997+08:00",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01T10:39:38.586757+08:00",
+  "date": "2027-01-01",
   "last_fetch_urls": [
-    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
-    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
-    "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
-    "https://www.nasa.gov/image-article/snowy-chicago",
-    "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year"
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+    "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
   ],
   "last_new_urls": [
-    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
-    "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
+    "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
     "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
     "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
     "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
