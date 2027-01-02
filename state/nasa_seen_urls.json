@@ -1,18 +1,21 @@
 {
-  "updated_at": "2027-01-01T10:39:38.586757+08:00",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02T10:38:32.140912+08:00",
+  "date": "2027-01-02",
   "last_fetch_urls": [
-    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
-    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
-    "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
-    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
-    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa"
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+    "https://www.nasa.gov/news-release/nasa",
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
   ],
   "last_new_urls": [
-    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
-    "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out"
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting"
   ],
   "seen_urls": [
+    "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+    "https://www.nasa.gov/news-release/nasa",
     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
     "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out",
     "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
